@@ -8,8 +8,9 @@ msgstr ""
 "Project-Id-Version: desktop-cube\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2023-10-07 13:05+0200\n"
-"PO-Revision-Date: 2023-02-20 13:39+0000\n"
-"Last-Translator: Luna Jernberg <droidbittin@gmail.com>\n"
+"PO-Revision-Date: 2026-12-20 17:47+0000\n"
+"Last-Translator: Daniel Nylander "
+"<yeagersthlm2@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Swedish <https://hosted.weblate.org/projects/desktop-cube/"
 "core/sv/>\n"
 "Language: sv\n"
@@ -17,7 +18,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 4.16-dev\n"
+"X-Generator: Weblate 2027.1.0.dev0\n"
 
 #: src/ImageChooserButton.js:46
 msgid "Select File"
@@ -41,7 +42,7 @@ msgstr "Visa ändringslogg"
 
 #: resources/ui/settings.ui:22
 msgid "View Donors Hall-of-Fame"
-msgstr ""
+msgstr "Visa givarnas hederslista"
 
 #: resources/ui/settings.ui:28
 msgid "Donate"
@@ -57,27 +58,28 @@ msgstr "Översätt"
 
 #: resources/ui/settings.ui:53
 msgid "About the Desktop-Cube"
-msgstr ""
+msgstr "Om Desktop-Cube"
 
 #: resources/ui/settings.ui:65
 msgid "General"
-msgstr ""
+msgstr "Allmänt"
 
 #: resources/ui/settings.ui:70
 msgid "General Options"
-msgstr ""
+msgstr "Allmänna alternativ"
 
 #: resources/ui/settings.ui:71
 msgid "These options affect the cube both in desktop and overview mode."
 msgstr ""
+"De här alternativen påverkar kuben både på skrivbordet och i översiktsläget."
 
 #: resources/ui/settings.ui:75
 msgid "Gap between last and first workspace"
-msgstr ""
+msgstr "Avstånd mellan sista och första arbetsytan"
 
 #: resources/ui/settings.ui:76
 msgid "You cannot switch from the last to the first workspace anyways."
-msgstr ""
+msgstr "Det går ändå inte att växla från den sista till den första arbetsytan."
 
 #: resources/ui/settings.ui:87 resources/ui/settings.ui:110
 #: resources/ui/settings.ui:133 resources/ui/settings.ui:164
@@ -88,36 +90,36 @@ msgstr ""
 #: resources/ui/settings.ui:426 resources/ui/settings.ui:456
 #: resources/ui/settings.ui:487 resources/ui/settings.ui:518
 msgid "Reset to default value"
-msgstr ""
+msgstr "Återställ till standardvärdet"
 
 #: resources/ui/settings.ui:98
 msgid "Explode cube on vertical rotations"
-msgstr ""
+msgstr "Sprid ut kubens sidor vid lodrät rotation"
 
 #: resources/ui/settings.ui:99
 msgid "Rotate the cube up or down to show the 3D structure."
-msgstr ""
+msgstr "Rotera kuben uppåt eller nedåt för att visa dess 3D-struktur."
 
 #: resources/ui/settings.ui:121
 msgid "Enable central perspective for each monitor"
-msgstr ""
+msgstr "Aktivera centralt perspektiv för varje bildskärm"
 
 #: resources/ui/settings.ui:122
 #, javascript-format
 msgid "For an explanation, you can watch this video: %s."
-msgstr ""
+msgstr "Som förklaring kan du titta på den här videon: %s."
 
 #: resources/ui/settings.ui:144
 msgid "Window parallax effect"
-msgstr ""
+msgstr "Parallaxeffekt för fönster"
 
 #: resources/ui/settings.ui:175
 msgid "Background panorama"
-msgstr ""
+msgstr "Bakgrundspanorama"
 
 #: resources/ui/settings.ui:176
 msgid "See tooltip of the button for some hints."
-msgstr ""
+msgstr "Se knappens verktygstips för några ledtrådar."
 
 #: resources/ui/settings.ui:179
 msgid ""
@@ -125,99 +127,104 @@ msgid ""
 "in the equirectangular projection. A good source for such panoramas is "
 "polyhaven.com/hdris. Be sure to download the tone-mapped JPEG versions!"
 msgstr ""
+"Du kan använda valfri bild här. För bäst resultat bör den vara ett 360°-"
+"panorama i ekvirektangulär projektion. En bra källa till sådana panoraman är "
+"polyhaven.com/hdris. Ladda ned de tonmappade JPEG-versionerna!"
 
 #: resources/ui/settings.ui:201
 msgid "Advanced Options"
-msgstr ""
+msgstr "Avancerade alternativ"
 
 #: resources/ui/settings.ui:202
 msgid "Usually, you can leave these options to their default values."
-msgstr ""
+msgstr "Vanligtvis kan du lämna de här alternativen på sina standardvärden."
 
 #: resources/ui/settings.ui:206
 msgid "Edge switch pressure"
-msgstr ""
+msgstr "Tryck vid kantväxling"
 
 #: resources/ui/settings.ui:207
 msgid "The amount of pressure required to switch workspaces."
-msgstr ""
+msgstr "Hur mycket tryck som krävs för att växla arbetsyta."
 
 #: resources/ui/settings.ui:236
 msgid "Mouse rotation speed"
-msgstr ""
+msgstr "Rotationshastighet med musen"
 
 #: resources/ui/settings.ui:237
 msgid "A multiplier for the desktop cube rotation when dragged."
-msgstr ""
+msgstr "En multiplikator för skrivbordskubens rotation när du drar den."
 
 #: resources/ui/settings.ui:271
 msgid "Desktop"
-msgstr ""
+msgstr "Skrivbord"
 
 #: resources/ui/settings.ui:276
 msgid "Desktop Options"
-msgstr ""
+msgstr "Skrivbordsalternativ"
 
 #: resources/ui/settings.ui:277
 msgid ""
 "These options tweak the cube when switching workspaces outside the overview."
 msgstr ""
+"De här alternativen finjusterar kuben när du växlar arbetsyta utanför "
+"översikten."
 
 #: resources/ui/settings.ui:281
 msgid "Click and drag the desktop to rotate the cube"
-msgstr ""
+msgstr "Klicka och dra på skrivbordet för att rotera kuben"
 
 #: resources/ui/settings.ui:303
 msgid "Click and drag the panel to rotate the cube"
-msgstr ""
+msgstr "Klicka och dra på panelen för att rotera kuben"
 
 #: resources/ui/settings.ui:325
 msgid "Drag windows to the edge of the desktop to switch workspaces"
-msgstr ""
+msgstr "Dra fönster till skrivbordets kant för att växla arbetsyta"
 
 #: resources/ui/settings.ui:326 resources/ui/settings.ui:385
 msgid "You can configure the required pressure in the general options."
-msgstr ""
+msgstr "Du kan ställa in det tryck som krävs i de allmänna alternativen."
 
 #: resources/ui/settings.ui:352
 msgid "Overview"
-msgstr ""
+msgstr "Översikt"
 
 #: resources/ui/settings.ui:357
 msgid "Overview Options"
-msgstr ""
+msgstr "Översiktsalternativ"
 
 #: resources/ui/settings.ui:358
 msgid "These options tweak the cube in the overview."
-msgstr ""
+msgstr "De här alternativen finjusterar kuben i översikten."
 
 #: resources/ui/settings.ui:362
 msgid "Click and drag the overview to rotate the cube"
-msgstr ""
+msgstr "Klicka och dra i översikten för att rotera kuben"
 
 #: resources/ui/settings.ui:384
 msgid "Drag windows to the edge of the overview to switch workspaces"
-msgstr ""
+msgstr "Dra fönster till översiktens kant för att växla arbetsyta"
 
 #: resources/ui/settings.ui:407
 msgid "Gap between adjacent workspaces"
-msgstr ""
+msgstr "Avstånd mellan intilliggande arbetsytor"
 
 #: resources/ui/settings.ui:437
 msgid "Horizontal stretching of the cube"
-msgstr ""
+msgstr "Kubens vågräta utsträckning"
 
 #: resources/ui/settings.ui:438
 msgid "This ensures that you can see the cube's sides from the front."
-msgstr ""
+msgstr "Det gör att du kan se kubens sidor framifrån."
 
 #: resources/ui/settings.ui:467
 msgid "Opacity of the active workspace"
-msgstr ""
+msgstr "Opacitet för den aktiva arbetsytan"
 
 #: resources/ui/settings.ui:498
 msgid "Opacity of inactive workspaces"
-msgstr ""
+msgstr "Opacitet för inaktiva arbetsytor"
 
 #~ msgid "Gold Sponsors"
 #~ msgstr "Guldsponsorer"
